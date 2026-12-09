@@ -1,0 +1,78 @@
+/* Per-frame corrections for the staged pair storyboard crops. */
+const enemyPairFlip = Object.freeze(Array.from({length:5},()=>Object.freeze({flip:true})));
+window.FightPairArtManifest=Object.freeze({
+ 'grom-heavy':enemyPairFlip,'rauf-sweep':enemyPairFlip,'rauf-chain':enemyPairFlip,'inspector-counter':enemyPairFlip,
+ 'grom-throw':[
+  {floor:.891,actorHeight:219,actorGap:140},
+  {floor:.890,actorHeight:214,actorGap:100},
+  {floor:.893,actorHeight:212,actorGap:78},
+  {floor:.907,actorHeight:210,actorGap:68},
+  {floor:.907,actorHeight:225,actorGap:99,flip:true,contact:[.70,.883]}
+ ],
+ 'grom-strike':[
+  {floor:.902,actorHeight:219,actorGap:140},
+  {floor:.902,actorHeight:218,actorGap:126},
+  {floor:.902,actorHeight:212,actorGap:120,beat:'contact',contact:[.654,.44]},
+  {floor:.902,actorHeight:214,actorGap:142},
+  {floor:.902,actorHeight:215,actorGap:145}
+ ],
+ 'rauf-throw':[
+  {floor:.925,actorHeight:220,actorGap:122},
+  {floor:.925,actorHeight:218,actorGap:83},
+  {floor:.925,actorHeight:211,actorGap:74},
+  {floor:.925,actorHeight:220,actorGap:54},
+  {floor:.925,actorHeight:225,actorGap:92,flip:true,contact:[.70,.895]}
+ ],
+ 'inspector-throw':[
+  {floor:.925,actorHeight:228,actorGap:105},
+  {floor:.925,actorHeight:221,actorGap:82},
+  {floor:.925,actorHeight:220,actorGap:75},
+  {floor:.888,actorHeight:219,actorGap:102},
+  {floor:.891,actorHeight:220,actorGap:117,flip:true,contact:[.72,.873]}
+ ],
+ 'rauf-strike':[
+  {floor:.865,actorHeight:223,actorGap:142},
+  {floor:.885,actorHeight:222,actorGap:134},
+  {floor:.884,actorHeight:222,actorGap:135},
+  {floor:.853,actorHeight:222,actorGap:136,beat:'contact',contact:[.678,.353]},
+  {floor:.850,actorHeight:209,actorGap:143}
+ ],
+ 'inspector-strike':[
+  {floor:.891,actorHeight:218,actorGap:134},
+  {floor:.893,actorHeight:218,actorGap:123},
+  {floor:.899,actorHeight:217,actorGap:100,contact:[.575,.40]},
+  {floor:.871,actorHeight:219,actorGap:131},
+  {floor:.881,actorHeight:206,actorGap:130}
+ ],
+ 'grom-cross':[
+  {floor:.903,actorHeight:210,actorGap:139},
+  {floor:.907,actorHeight:208,actorGap:122},
+  {floor:.907,actorHeight:212,actorGap:123,beat:'contact',contact:[.652,.43]},
+  {floor:.892,actorHeight:206,actorGap:142},
+  {floor:.891,actorHeight:205,actorGap:137}
+ ],
+ 'grom-lowkick':[
+  {floor:.849,actorHeight:214,actorGap:140},
+  {floor:.847,actorHeight:212,actorGap:140},
+  {floor:.846,actorHeight:208,actorGap:140,beat:'contact',contact:[.624,.829]},
+  {floor:.846,actorHeight:210,actorGap:147},
+  {floor:.846,actorHeight:213,actorGap:146}
+ ],
+ 'inspector-kick':[
+  {floor:.898,actorHeight:211,actorGap:131},
+  {floor:.889,actorHeight:211,actorGap:129},
+  {floor:.889,actorHeight:210,actorGap:141,beat:'contact',contact:[.65,.58]},
+  {floor:.865,actorHeight:210,actorGap:145},
+  {floor:.868,actorHeight:210,actorGap:144}
+ ]
+});
+
+
+window.FightRisingPairArt=Object.freeze({'grom-up':{floor:.95,actorHeight:244,actorGap:137,anchorX:.49,contact:[.62,.17]},'grom-knee':{floor:.958,actorHeight:244,actorGap:87,anchorX:.53,contact:[.64,.282]}});
+
+window.FightStrike160=Object.freeze({
+ combo:{actorHeight:278,actorGap:182,floor:.9795,anchorX:.5245,plantX:.2622,contact:[.7176,.1918]},
+ kick:{actorHeight:291,actorGap:196,floor:.9801,anchorX:.4521,plantX:.1587,contact:[.6916,.3245]},
+ turn:{actorHeight:293,actorGap:183,floor:.9897,anchorX:.4884,plantX:.2209,contact:[.7849,.1849]},
+ throw:{actorHeight:256,actorGap:72,floor:.9806,anchorX:.4455,plantX:.3267,contact:[.4059,.4013]}
+});

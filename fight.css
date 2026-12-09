@@ -1,0 +1,81 @@
+:root{color-scheme:dark;--hot:#ffbe59;--ink:#071017;--cyan:#5ee9e1;--glass:#0b141eea}*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overscroll-behavior:none}body{display:grid;place-items:center;background:radial-gradient(ellipse at 70% 20%,#284152,#121823 44%,#06090e 82%);font-family:Impact,"Arial Black","Segoe UI",sans-serif;color:#fff4db;user-select:none}button{font:inherit;color:inherit;cursor:pointer;touch-action:none}button:focus-visible{outline:2px solid #fff;outline-offset:3px}button:hover{filter:brightness(1.15)}button:active,button.active{filter:brightness(1.4);transform:scale(.94)}[hidden]{display:none!important}#cabinet{position:relative;overflow:hidden;isolation:isolate;width:min(100vw,178.571dvh);height:min(100dvh,56vw);background:#121b2b;border:1px solid #496377;box-shadow:0 12px 60px #000b;touch-action:none}#ring{width:100%;height:100%;display:block}#front{isolation:isolate;position:absolute;inset:0;display:grid;align-items:center;background:linear-gradient(90deg,#081019 2%,#0a111bee 23%,#15202b4a 62%,#12202d12 100%);overflow:hidden}.titleArt{position:absolute;inset:0;background:linear-gradient(90deg,#071019 1%,#071019d9 27%,#0a111b00 65%),var(--cover,none) 68% 46%/cover no-repeat;z-index:-1}.titleCopy{padding:3% 6%;max-width:85%;text-shadow:0 3px 8px #000}h1{font-size:clamp(28px,8vw,108px);line-height:.89;margin:.13em 0;letter-spacing:-.018em;font-style:italic;white-space:nowrap;color:#fff4da}h1 span{color:var(--hot);text-shadow:0 3px #7f3b23,0 6px 15px #1f120a}.eyebrow{font:bold clamp(8px,1.3vw,16px)/1.2 "Segoe UI",sans-serif;letter-spacing:.24em;color:#83e1de}.titleCopy p{font:600 clamp(10px,1.8vw,19px)/1.43 "Segoe UI",sans-serif;color:#d7e3e9;margin:.8em 0}.frontActions,#overActions{display:flex;gap:.55rem;flex-wrap:wrap}.frontActions button,#overActions button{border:1px solid #7898ad;border-radius:4px;padding:.62em .95em;background:#142332;background-image:linear-gradient(120deg,#26394a80,#1a253000);font-size:clamp(10px,1.65vw,18px)}button.primary{color:#24140b;background:linear-gradient(160deg,#ffe1a0,#f6a049 70%);border-color:#ffdb88;box-shadow:0 4px #894125;text-shadow:none}.primary b{margin-left:1em}.rivals{display:flex;flex-wrap:wrap;gap:.65em;font:bold clamp(7px,1vw,12px)/1.2 "Segoe UI",sans-serif;color:#9eb3c8;margin-top:1.55em;letter-spacing:.1em}#hud{position:absolute;top:3%;left:5%;right:5%;display:grid;grid-template-columns:1fr auto 1fr;gap:2%;align-items:start;pointer-events:none}.vital{display:grid;gap:3px;text-shadow:0 2px 6px #000;font-style:italic;font-size:clamp(9px,2.7vw,24px);letter-spacing:.06em}.vital.enemy{text-align:right}.health{height:clamp(7px,1.2vw,15px);border:1px solid #f1d0a6;border-radius:4px;background:#391d28;overflow:hidden}
+.health>span{display:block;width:100%;height:100%;background:linear-gradient(#fff2ab,#ec8c48);transform:scaleX(var(--life,1));transform-origin:left center}
+.vital.enemy .health>span{background:linear-gradient(#9effe5,#299fa5);transform-origin:right center}.match{text-align:center;background:#111720d9;border:1px solid #877059;border-radius:4px;box-shadow:0 4px 12px #0008;padding:1px .5em;min-width:2.4em;font-size:clamp(14px,3vw,30px);line-height:1}.match small{display:block;font:800 .4em/1.6 "Segoe UI";color:var(--cyan)}.toggles{position:absolute;top:2%;right:1.2%;z-index:6;display:flex;gap:4px}.toggles button{font:700 clamp(10px,1.8vw,16px) "Segoe UI";width:2.15em;height:2.15em;border:1px solid #688ca2;border-radius:6px;background:#132434dc}.playing .toggles{top:15%;right:3%}#controls{position:absolute;inset:auto 2.4% 2.5%;display:flex;justify-content:space-between;align-items:flex-end;pointer-events:none;z-index:2}#stick{width:clamp(82px,19vh,154px);aspect-ratio:1;position:relative;touch-action:none;pointer-events:auto;background:radial-gradient(#152d41a6,#0b1528b5);border:1px solid #9bbbdc88;border-radius:50%;box-shadow:0 5px 25px #0007}.stickRing{position:absolute;inset:11%;border:1px solid #a7ccdb38;border-radius:50%;pointer-events:none}#stick button{border:0;background:none;color:#b9daef;position:absolute;padding:0;width:35%;height:35%;font-size:clamp(10px,2.5vh,20px);pointer-events:none}#stick .up{top:0;left:32.5%}#stick .down{bottom:0;left:32.5%}#stick .left{left:0;top:32.5%}#stick .right{right:0;top:32.5%}#knob{position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle at 35% 22%,#b4e9f6,#48778f 44%,#0d1e2d);border:1px solid #b1e6f4;pointer-events:none;transform:translate(var(--dx,0),var(--dy,0))}.attack{display:flex;align-items:end;gap:clamp(4px,1.4vw,16px);pointer-events:auto}.attack button{display:grid;place-content:center;width:clamp(42px,8.6vw,78px);aspect-ratio:1;border:1px solid #ffd08f;border-radius:50%;background:radial-gradient(circle at 31% 17%,#553c31,#231a24 63%);box-shadow:inset 0 0 0 3px #ffffff12,0 3px 10px #0007;font-size:clamp(14px,3.8vw,35px);line-height:.9}.attack button:nth-child(2){border-color:#74cef0;background:radial-gradient(circle at 31% 17%,#376183,#172238 63%);margin-bottom:18%}.attack button:nth-child(3){border-color:#c995ff;background:radial-gradient(circle at 31% 17%,#693b85,#241936 63%)}.attack small{font:bold clamp(5px,.9vw,10px) "Segoe UI";margin-top:.4em;letter-spacing:.06em}#overlay{position:absolute;inset:0;background:#070c16d2;z-index:5;display:grid;place-items:center;overflow:auto;padding:2%}.dialog{width:min(85%,570px);border:1px solid #8faaad;border-top:3px solid var(--hot);border-radius:8px;padding:clamp(10px,2.6vw,30px);background:linear-gradient(145deg,#172e40,#101522);box-shadow:0 12px 40px #000a}.dialog h2{margin:.19em 0 .35em;font-style:italic;font-size:clamp(18px,4.7vw,49px);line-height:1}.dialog p,.dialog li{font:600 clamp(9px,1.5vw,16px)/1.35 "Segoe UI",sans-serif;color:#d7e7ef}.dialog ul{padding-left:1.2em;margin:.4em 0 .8em}.dialog p{margin:.4em 0 .8em}#callout{position:absolute;pointer-events:none;z-index:3;top:30%;left:0;right:0;color:#ffdd91;text-shadow:0 3px #802f35,0 4px 20px #000;text-align:center;font-size:clamp(16px,5vw,53px);font-style:italic;letter-spacing:.06em;transition:opacity .15s}.reduced #callout{transition:none}@media (orientation:portrait){#cabinet{width:100vw;height:min(78dvh,130vw)}#ring{position:absolute;height:auto;aspect-ratio:1000/560;top:18%}#front{background:linear-gradient(0deg,#081019 4%,#0a111b 22%,#15202b85 60%,#12202d1b 100%);align-items:end}.titleArt{background:linear-gradient(0deg,#071019 4%,#071019db 26%,#0a111b00 64%),var(--cover,none) 67% 12%/auto 80% no-repeat}.titleCopy{padding:8% 6%;max-width:none}h1{font-size:12vw}.titleCopy p{font-size:3.3vw}.frontActions button,#overActions button{font-size:3.25vw}.rivals{font-size:2.1vw}#controls{bottom:4%;left:4%;right:4%}#stick{width:29vw}.attack button{width:13vw;font-size:5vw}.attack small{font-size:1.5vw}.dialog p,.dialog li{font-size:3vw}.playing .toggles{top:10%}#callout{top:38%}}
+#callout{top:22%;font-size:clamp(16px,4.5vw,47px)}@media(orientation:portrait){#callout{top:28%}}
+
+.roster-overlay .dialog{width:min(88%,590px);padding:clamp(7px,1.9vw,22px);}.roster-card{display:flex;align-items:center;gap:15px;margin-bottom:8px;background:radial-gradient(ellipse at 38% 52%,#62464466,transparent 71%);}.roster-card img{display:block;width:52%;height:min(44dvh,320px);object-fit:contain;}.roster-card p{max-width:39%;font-weight:700}@media(orientation:portrait){.roster-card{display:block;text-align:center}.roster-card img{width:100%;height:min(36dvh,71vw);}.roster-card p{max-width:none;}}
+
+/* A portrait browser never exposes the playable cabinet. */
+#cabinet[data-orientation-blocked]{visibility:hidden;pointer-events:none}
+#rotate-screen{position:fixed;inset:0;z-index:20;display:grid;place-items:center;overflow:auto;overscroll-behavior:contain;padding:24px;padding-top:max(24px,env(safe-area-inset-top));padding-right:max(24px,env(safe-area-inset-right));padding-bottom:max(24px,env(safe-area-inset-bottom));padding-left:max(24px,env(safe-area-inset-left));background:radial-gradient(ellipse at 65% 24%,#2b4654,#101923 57%,#080d15 89%);text-align:center;user-select:text}
+.rotate-card{width:min(100%,390px);padding:clamp(20px,7vw,34px);border:1px solid #6f8796;border-top:3px solid var(--hot);border-radius:14px;background:linear-gradient(145deg,#172e40,#101522);box-shadow:0 12px 40px #000a}
+.rotate-icon{width:96px;height:76px;margin:0 auto 15px;color:var(--hot)}
+.rotate-card .rotate-kicker{margin:0 0 .45rem;color:var(--cyan);font-size:.77rem;font-weight:800;letter-spacing:.18em}
+.rotate-card h2{margin:.12em 0 .45em;color:#fff4da;font-size:clamp(1.7rem,8vw,3rem);line-height:1.04;font-style:italic;outline:none}
+.rotate-card p{margin:0;color:#d7e7ef;font:600 1rem/1.5 'Segoe UI',sans-serif}
+
+/* Large four-way touch pad; diagonal sectors are still handled by pointer capture. */
+#controls{left:max(2.4%,env(safe-area-inset-left));right:max(2.4%,env(safe-area-inset-right));bottom:max(2.5%,env(safe-area-inset-bottom))}
+#stick{width:clamp(138px,46dvh,196px);border-radius:29%;background:radial-gradient(#294055b0,#0d1828d1);border-color:#9bbbdc71}
+.stickRing{inset:8%;border-radius:31%}
+#stick button{width:34%;height:34%;display:grid;place-items:center;border:1px solid #8daabd75;border-radius:26%;background:linear-gradient(155deg,#34556bc9,#141c2bda);color:#eafaff;font-size:clamp(22px,6.7dvh,32px);line-height:1;text-shadow:0 2px 6px #000;box-shadow:0 2px 6px #0008,inset 0 1px #e0f9ff45}
+#stick .up{top:0;left:33%}#stick .down{bottom:0;left:33%}
+#stick .left{left:0;top:33%}#stick .right{right:0;top:33%}
+#stick button.held{background:linear-gradient(155deg,#436f85,#294157);border-color:#b9ffed;color:#d6ff9f}
+#knob{inset:41%;opacity:.68}
+.attack button.combo-next{border-color:#fff1b1;box-shadow:0 0 0 2px #efc560,0 0 14px #efc5609a}
+@media (max-height:300px) and (orientation:landscape){#stick{width:clamp(112px,48dvh,145px)}}
+
+/* Keep the original three touch targets; shortcuts live on their own row. */
+.attack{position:relative}
+.shortcuts{position:absolute;right:0;bottom:calc(100% + clamp(5px,1.3vh,12px));display:flex;gap:clamp(4px,1vw,12px);pointer-events:auto}
+.attack .shortcuts button{width:auto;min-width:clamp(58px,10.6vw,101px);min-height:clamp(40px,7.7dvh,52px);aspect-ratio:auto;padding:2px 6px;margin:0;border-radius:10px;font:900 clamp(10px,1.7vw,16px)/1 "Segoe UI",sans-serif;touch-action:none;white-space:nowrap;letter-spacing:.04em}
+.attack .shortcuts [data-move="combo"]{color:#d7fbff;border-color:#76dfec;background:linear-gradient(#2c5665,#142734)}
+
+/* The ID-based default button rules must not override a primary action. */
+#overActions button.primary,.frontActions button.primary{color:#24140b;background:linear-gradient(160deg,#ffe1a0,#f6a049 70%);border-color:#ffdb88}
+#overActions button:focus-visible,.frontActions button:focus-visible{outline:2px solid #fff4be;outline-offset:3px}
+#controls[hidden]{display:none!important}
+.playing.near-left #stick,.playing.near-right .attack{opacity:.64}
+
+/* Keep cinematic text above the highest throw, out of the fighter silhouettes. */
+#callout.cinema-caption{top:12%;font-size:clamp(14px,3.05vw,34px);letter-spacing:.11em;text-shadow:0 2px #772b34,0 4px 12px #000}
+
+/* Short confirmation above the action, not across the fighters. */
+#callout.impact-tag{top:14%;font:800 clamp(11px,2.1vw,22px)/1.15 'Segoe UI',sans-serif;letter-spacing:.035em;text-shadow:0 2px 6px #000;color:#ffe1a3}
+
+/* Anchor touch controls to the screen, including the side bars on long phones. */
+@media (orientation:landscape){
+ .playing #controls{
+  position:fixed;
+  left:max(6px,calc(env(safe-area-inset-left,0px) + 3px));
+  right:max(6px,calc(env(safe-area-inset-right,0px) + 3px));
+  bottom:max(6px,calc(env(safe-area-inset-bottom,0px) + 3px));
+ }
+ .playing #overlay{position:fixed}
+ .playing #stick{
+  background:radial-gradient(#29405566,#0d18282a);
+  border-color:#9bbbdc4a;
+  box-shadow:0 3px 12px #0005;
+ }
+ .playing #stick button{background:linear-gradient(155deg,#34556ba8,#141c2ba8)}
+ .playing #stick button.held{background:linear-gradient(155deg,#436f85,#294157)}
+ .playing .attack > [data-move="b"]{margin-bottom:clamp(5px,1.8dvh,12px)}
+}
+
+/* Use the game feedback, not a rectangular Android WebView overlay. */
+button,#stick{-webkit-tap-highlight-color:transparent}
+
+/* Browser tournament title and quick keyboard guide. */
+.titleCopy .web-controls{margin-top:1.55em;font-size:clamp(12px,1.15vw,15px);font-weight:600;line-height:1.8}
+.web-controls kbd{display:inline-grid;place-items:center;min-width:1.5em;margin-inline:.54em .15em;padding:0 .24em;border-radius:4px;border:1px solid #7d93a3;background:#132331dd;color:#fff4d9;font:700 1em/1.48 'Segoe UI',sans-serif}
+.web-controls kbd:first-child{margin-left:0}
+.web-controls .touch-hint{display:none}
+@media (pointer:coarse){.web-controls .desktop-hint{display:none}.web-controls .touch-hint{display:inline}}
+.frontActions button,.toggles button{transition:filter .14s,transform .12s}
+.frontActions button:hover,.toggles button:hover{filter:brightness(1.13)}
+.frontActions button:active,.toggles button:active{transform:translateY(1px)}
+button:focus-visible{outline:2px solid #ffe6a5;outline-offset:3px}
+#rotate-screen{background:linear-gradient(180deg,#06101bd4,#08131fee),url('art/cover.webp') 66% center/cover no-repeat}
+.rotate-card{border-color:#b39869;border-top-color:#ffbe59}
+@media (prefers-reduced-motion:reduce){.frontActions button,.toggles button{transition:none}}
